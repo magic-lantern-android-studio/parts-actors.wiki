@@ -17,7 +17,7 @@ The following Magic Lantern Android Studio libraries must first be built prior t
 * Android Magic Lantern Core Runtime Engine Library, **mlert.jar** (see build instructions for [mlert.jar](https://github.com/magic-lantern-android-studio/core-runtime/wiki/Developer-Home-Page))
 * Android Magic Lantern Application Framework Base Library, **parts.jar** (see build instructions for [parts.jar](https://github.com/magic-lantern-android-studio/parts-base/wiki/Developer-Home-Page))
 * Android Magic Lantern Application Framework Media Reference Library, **mrefs.jar** (see build instructions for [mrefs.jar](https://github.com/magic-lantern-android-studio/parts-mrefs/wiki/Developer-Home-Page))
-* Android Magic Lantern Application Framework Property Library, **props.jar** (see build instructions for [props.jar](https://github.com/magic-lantern-android-studio/parts-props/wiki/Developer-Home-Page))
+* Android Magic Lantern Application Framework Props Library, **props.jar** (see build instructions for [props.jar](https://github.com/magic-lantern-android-studio/parts-props/wiki/Developer-Home-Page))
 
 ## Build Application Framework Actors Library
 
