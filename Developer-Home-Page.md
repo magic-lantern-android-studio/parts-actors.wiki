@@ -13,11 +13,11 @@ This page provides information on developing the Magic Lantern Android Studio **
 
 The following Magic Lantern Android Studio libraries must first be built prior to building the actors.jar library.
 
-* [mlmath.jar](https://github.com/magic-lantern-android-studio/core-math/wiki/Developer-Home-Page)
-* [mlert.jar](https://github.com/magic-lantern-android-studio/core-runtime/wiki/Developer-Home-Page)
-* [parts.jar](https://github.com/magic-lantern-android-studio/parts-base/wiki/Developer-Home-Page)
-* [mrefs.jar](https://github.com/magic-lantern-android-studio/parts-mrefs/wiki/Developer-Home-Page)
-* [props.jar](https://github.com/magic-lantern-android-studio/parts-props/wiki/Developer-Home-Page)
+* Android Magic Lantern Core Math Utility Library, **mlmath.jar** (see build instructions for [mlmath.jar](https://github.com/magic-lantern-android-studio/core-math/wiki/Developer-Home-Page))
+* Android Magic Lantern Core Runtime Engine Library, **mlert.jar** (see build instructions for [mlert.jar](https://github.com/magic-lantern-android-studio/core-runtime/wiki/Developer-Home-Page))
+* Android Magic Lantern Application Framework Base Library, **parts.jar** (see build instructions for [parts.jar](https://github.com/magic-lantern-android-studio/parts-base/wiki/Developer-Home-Page))
+* Android Magic Lantern Application Framework Media Reference Library, **mrefs.jar** (see build instructions for [mrefs.jar](https://github.com/magic-lantern-android-studio/parts-mrefs/wiki/Developer-Home-Page))
+* Android Magic Lantern Application Framework Property Library, **props.jar** (see build instructions for [props.jar](https://github.com/magic-lantern-android-studio/parts-props/wiki/Developer-Home-Page))
 
 ## Build Application Framework Actors Library
 
